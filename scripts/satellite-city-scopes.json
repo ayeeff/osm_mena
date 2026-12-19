@@ -242,21 +242,41 @@
   "name": "Doha",
   "lat": 25.29,
   "lng": 51.53,
-  "z14": 132,
-  "cols": 12,
-  "rows": 11,
-  "minLon": 51.394043,
+  "z14": 169,
+  "cols": 13,
+  "rows": 13,
+  "minLon": 51.37207,
   "maxLon": 51.657715,
-  "minLat": 25.165173,
-  "maxLat": 25.383735,
+  "minLat": 25.145285,
+  "maxLat": 25.403585,
   "bytes": 3328992
  },
  {
   "slug": "bamako",
-  "z14": 0
+  "name": "Bamako",
+  "lat": 12.64019,
+  "lng": -7.99805,
+  "z14": 1428,
+  "cols": 42,
+  "rows": 34,
+  "minLon": -8.459473,
+  "maxLon": -7.536621,
+  "minLat": 12.189704,
+  "maxLat": 12.918907,
+  "bytes": 11740158
  },
  {
   "slug": "casablanca",
-  "z14": 0
+  "name": "Casablanca",
+  "lat": 33.59591,
+  "lng": -7.62451,
+  "z14": 1440,
+  "cols": 45,
+  "rows": 32,
+  "minLon": -8.085938,
+  "maxLon": -7.097168,
+  "minLat": 33.247876,
+  "maxLat": 33.83392,
+  "bytes": 7188062
  }
 ]
